@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".FruitListActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/shape3"
+            android:fontFamily="casual"
+            android:text="Fruits' List"
+            android:textAlignment="center"
+            android:textColor="#C8235A"
+            android:textSize="50sp"
+            android:textStyle="bold" />
+
+        <!--        fruit 1-->
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:src="@drawable/mango"
+        android:scaleType="centerCrop"
+        android:layout_marginBottom="10dp"/>
+
+
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Mango is a tropical fruit originated from south Asia.Mostly mangoes are oval in shape and the colours vary from green,yellow and red.It contain one seed that is inedible."
+        android:textSize="25sp"
+        android:padding="15dp"/>
+
+<!--        fruit 2-->
+        <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:src="@drawable/coconut"
+        android:scaleType="centerCrop"
+        android:layout_marginBottom="10dp"/>
+
+
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Coconut is a large palm that fruits all year round. It is grown throughout the humid tropical zone, particularly in coastal regions but also up to 1000 metres above sea level."
+            android:textSize="25sp"
+            android:padding="15dp"/>
+
+<!--fruit 3-->
+        <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:src="@drawable/avocado"
+        android:scaleType="centerCrop"
+        android:layout_marginBottom="10dp"/>
+
+
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Avocado is tropical and subtropical fruit that is native to Mexico and central America.Avocado have greenish or yellowish flesh with a buttery consistency and nutty flavour."
+            android:textSize="25sp"
+            android:padding="15dp"/>
+
+<!--fruit4-->
+        <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:src="@drawable/blue"
+        android:scaleType="centerCrop"
+        android:layout_marginBottom="10dp"/>
+
+
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Blueberries are small, dark blue fruits that grow on bushes. They have a mildly tart taste."
+            android:textSize="25sp"
+            android:padding="15dp"/>
+
+<!--fruit 5-->
+        <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:src="@drawable/quavas"
+        android:scaleType="centerCrop"
+        android:layout_marginBottom="10dp"/>
+
+
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Guava produces solitary white flowers and a berry fruit. The fruit is oval in shape and green to yellow in color. The flesh inside can be white, yellow, pink or red in color and contains numerous yellowish seeds"
+            android:textSize="25sp"
+            android:padding="15dp"/>
+
+<!--fruit 6-->
+        <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:src="@drawable/kiwi"
+        android:scaleType="centerCrop"
+        android:layout_marginBottom="10dp"/>
+
+
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Kiwi is a small, oval-shaped fruit with fuzzy brown skin and bright green flesh inside.
+It has tiny black seeds arranged in a circle around a white core.
+The taste is sweet-tart, refreshing, and slightly tangy, with a unique tropical flavor."
+            android:textSize="25sp"
+            android:padding="15dp"/>
+
+<!--fruit 7-->
+       <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:src="@drawable/durian"
+        android:scaleType="centerCrop"
+        android:layout_marginBottom="10dp"/>
+
+
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Durian is a large tropical fruit covered in a thick, spiky, greenish-brown husk.
+Inside, it has creamy, custard-like flesh with a strong, distinctive aroma that is famously pungent.
+The taste is rich and sweet with hints of almond and savory notes, while the shape is oval or oblong."
+            android:textSize="25sp"
+            android:padding="15dp"/>
+
+<!--fruit 8-->
+        <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:src="@drawable/pears"
+        android:scaleType="centerCrop"
+        android:layout_marginBottom="10dp"/>
+
+
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pear is a sweet, juicy fruit with a smooth skin that ranges from green to yellow, and sometimes red or brown.
+It has a soft, grainy texture inside and a mildly sweet, refreshing taste.
+The fruit typically has a rounded bottom that tapers toward the stem, giving it a classic teardrop shape."
+            android:textSize="25sp"
+            android:padding="15dp"/>
+
+<!--fruit 8-->
+        <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:src="@drawable/pineaple"
+        android:scaleType="centerCrop"
+        android:layout_marginBottom="10dp"/>
+
+
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pineapple is a large tropical fruit with rough, spiky golden-brown skin and a crown of stiff green leaves.
+Its flesh is bright yellow, juicy, and fibrous, with a rich sweet-and-tart flavor.
+The fruit has a cylindrical shape and a refreshing tropical aroma."
+            android:textSize="25sp"
+            android:padding="15dp"/>
+
+
+<!--fruit 9-->
+        <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:src="@drawable/black"
+        android:scaleType="centerCrop"
+        android:layout_marginBottom="10dp"/>
+
+
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="The blackberry is a dark, edible fruit that appears on prickly bushes (brambles) of the genus Rubus, a member of the rose family."
+            android:textSize="25sp"
+            android:padding="15dp"/>
+
+<!--        fruit 1o -->
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:src="@drawable/grape"
+            android:scaleType="centerCrop"
+            android:layout_marginBottom="10dp"/>
+
+
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Grape is a subtropical citrus tree known for its relatively large, sour to semi-sweet, somewhat bitter fruit.The flesh of the fruit is segmented and varies in color from pale yellow to dark red."
+            android:textSize="25sp"
+            android:padding="15dp"/>
+
+<!--        fruit 11-->
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:src="@drawable/banana"
+            android:scaleType="centerCrop"
+            android:layout_marginBottom="10dp"/>
+
+
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="The skin of the banana is usually yellow when it is ripe, but it can also be green, red, or purple depending on the variety."
+            android:textSize="25sp"
+            android:padding="15dp"/>
+
+    </LinearLayout>
+
+
+</ScrollView>

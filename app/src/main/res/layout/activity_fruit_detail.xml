@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".FruitDetailActivity">
+
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Fruit Details"
+        android:textSize="50sp"
+        android:textAlignment="center"
+        android:fontFamily="cursive"
+        android:textColor="#0d892c"
+        android:textStyle="bold"
+        android:background="@drawable/shape2"/>
+
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:src="@drawable/mango"
+        android:scaleType="centerCrop"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textStyle="italic"
+        android:text="Mango Fruit"
+        android:textSize="35sp"
+        android:textAlignment="center"
+        android:layout_marginVertical="15dp"
+        android:textColor="#A52A2A"
+        android:fontFamily="serif"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="The scientific name of a mango is magifera indi.Mango is not only delicious but also contain many nutrients such as fibre,vitamin,copper and folate.Since mangoes have high level of natural sugar , it may help prevent diabetes."
+        android:textSize="25sp"
+        android:justificationMode="inter_word"
+
+        android:padding="20dp"/>
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:src="@drawable/avocado"
+        android:scaleType="centerCrop"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textStyle="italic"
+        android:text="Avocado Fruit"
+        android:textSize="35sp"
+        android:textAlignment="center"
+        android:layout_marginVertical="15dp"
+        android:textColor="#A52A2A"
+        android:fontFamily="serif"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Avocados contain a wide range of nutrients like magnesium,potassium and pantothenic acid. Health benefits of avocado consumption may include improving digestion, lowering the risk of depression, and preventing bone loss."
+        android:textSize="25sp"
+        android:justificationMode="inter_word"
+
+        android:padding="20dp"/>
+
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:src="@drawable/pears"
+        android:scaleType="centerCrop"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textStyle="italic"
+        android:text="Pear Fruit"
+        android:textSize="35sp"
+        android:textAlignment="center"
+        android:layout_marginVertical="15dp"
+        android:textColor="#A52A2A"
+        android:fontFamily="serif"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pears are a sweet, tasty fruit that's full of fiber, low in calories, and loaded with antioxidants, including vitamin C. They are native to Europe and West Asia and have been used in anti-inflammatory, diuretic, and anti-hyperglycemic remedies in China for more than 2,000 years. And pears' benefits for health, such as protection from stroke and some cancers, are backed by research."
+        android:textSize="25sp"
+        android:justificationMode="inter_word"
+
+        android:padding="20dp"/>
+
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:src="@drawable/coconut"
+        android:scaleType="centerCrop"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textStyle="italic"
+        android:text="Coconut Fruit"
+        android:textSize="35sp"
+        android:textAlignment="center"
+        android:layout_marginVertical="15dp"
+        android:textColor="#A52A2A"
+        android:fontFamily="serif"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Coconuts are low in carbs and high in fiber and healthy fats. They’re high in antioxidants and other compounds that may help support blood sugar management. Coconut is the fruit of the coconut palm (Cocos nucifera), which is commonly used for its water, milk, oil, and tasty meat."
+        android:textSize="25sp"
+        android:justificationMode="inter_word"
+
+        android:padding="20dp"/>
+
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:src="@drawable/durian"
+        android:scaleType="centerCrop"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textStyle="italic"
+        android:text="Durian Fruit"
+        android:textSize="35sp"
+        android:textAlignment="center"
+        android:layout_marginVertical="15dp"
+        android:textColor="#A52A2A"
+        android:fontFamily="serif"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Popular in Southeast Asia, durian is often called the (king of fruits) due to its overwhelmingly sweet taste and intensely pungent smell. Though higher in fat and calories than many other fruits, durian's nutrition makeup offers a wide variety of vitamins and minerals, making it a well-rounded choice for fruit   lovers across the global."
+        android:textSize="25sp"
+        android:justificationMode="inter_word"
+
+        android:padding="20dp"/>
+
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:src="@drawable/blue"
+        android:scaleType="centerCrop"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textStyle="italic"
+        android:text="Blue Berry Fruit"
+        android:textSize="35sp"
+        android:textAlignment="center"
+        android:layout_marginVertical="15dp"
+        android:textColor="#A52A2A"
+        android:fontFamily="serif"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Blueberries are a healthy food full of vitamins C and K1, manganese, and several other beneficial plant compounds. Eating them often may help with heart disease, brain health, and blood sugar levels."
+        android:textSize="25sp"
+        android:justificationMode="inter_word"
+
+        android:padding="20dp"/>
+
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:src="@drawable/quavas"
+        android:scaleType="centerCrop"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textStyle="italic"
+        android:text="Quava Fruit"
+        android:textSize="35sp"
+        android:textAlignment="center"
+        android:layout_marginVertical="15dp"
+        android:textColor="#A52A2A"
+        android:fontFamily="serif"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="It is a tropical fruit packed with nutrients.It has high source of vitamin C that boosts the body immunity and protect body's cells from damage.Fresh fruit is a very rich source of potassium. It contains more potassium than other fruits like banana weight per weight. Potassium is an important component of cells and body fluids that helps control heart rate and blood pressure."
+        android:textSize="25sp"
+        android:justificationMode="inter_word"
+
+        android:padding="20dp"/>
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:src="@drawable/black"
+        android:scaleType="centerCrop"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textStyle="italic"
+        android:text="Black Berry Fruit"
+        android:textSize="35sp"
+        android:textAlignment="center"
+        android:layout_marginVertical="15dp"
+        android:textColor="#A52A2A"
+        android:fontFamily="serif"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="The blackberry fruit is packed with vitamins C, K, and E. The fruit is rich in dietary fiber and low in sugar. Antioxidants such as anthocyanins are used to combact diabetes and certain type of cancer.Since it has a lot of fibre it helps in constipation."
+        android:textSize="25sp"
+        android:justificationMode="inter_word"
+
+        android:padding="20dp"/>
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:src="@drawable/banana"
+        android:scaleType="centerCrop"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textStyle="italic"
+        android:text="Banana Fruit"
+        android:textSize="35sp"
+        android:textAlignment="center"
+        android:layout_marginVertical="15dp"
+        android:textColor="#A52A2A"
+        android:fontFamily="serif"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Bananas are a source of fiber, potassium, vitamin B6, vitamin C, and various antioxidants and phytonutrients. Possible benefits include protecting against heart disease and supporting digestive health. Bananas come from a family of plants called Musa that are native to Southeast Asia."
+        android:textSize="25sp"
+        android:justificationMode="inter_word"
+
+        android:padding="20dp"/>
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:src="@drawable/kiwi"
+        android:scaleType="centerCrop"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textStyle="italic"
+        android:text="Kiwi Fruit"
+        android:textSize="35sp"
+        android:textAlignment="center"
+        android:layout_marginVertical="15dp"
+        android:textColor="#A52A2A"
+        android:fontFamily="serif"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="The kiwifruit, or Chinese gooseberry, has a reputation as a health food because of its high vitamin C content, and the fruit is also rich in other nutrients. The nutrients in kiwifruit may help reduce blood pressure, boost wound healing and  help maintain bowel health."
+        android:textSize="25sp"
+        android:justificationMode="inter_word"
+
+        android:padding="20dp"/>
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:src="@drawable/grape"
+        android:scaleType="centerCrop"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textStyle="italic"
+        android:text="Grape Fruit"
+        android:textSize="35sp"
+        android:textAlignment="center"
+        android:layout_marginVertical="15dp"
+        android:textColor="#A52A2A"
+        android:fontFamily="serif"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Grapes are loaded with nutrients and provide many of the same health advantages of wine without the alcohol.Grapes contain bundle of fiber content, which can help ensure smooth digestion.Grapes contain the antioxidants lutein and zeaxanthin, which can help maintain eye health."
+        android:textSize="25sp"
+        android:justificationMode="inter_word"
+
+        android:padding="20dp"/>
+
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:src="@drawable/pineaple"
+        android:scaleType="centerCrop"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textStyle="italic"
+        android:text="Pineapple Fruit"
+        android:textSize="35sp"
+        android:textAlignment="center"
+        android:layout_marginVertical="15dp"
+        android:textColor="#A52A2A"
+        android:fontFamily="serif"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pineapple contains nutrients and beneficial compounds, such as vitamin C, manganese, and enzymes. Eating pineapple may help boost immunity, lower cancer risk, and improve recovery time after surgery.
+Pineapple is high in fiber and low in calories, which promotes your digestion and also help ward off cravings and hunger, ability to keep you feeling full which can aid in weight maintenance."
+        android:textSize="25sp"
+        android:justificationMode="inter_word"
+
+        android:padding="20dp"/>
+</LinearLayout>
+
+</ScrollView>

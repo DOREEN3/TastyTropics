@@ -1,0 +1,795 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".RecipeActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="10dp">
+
+        <!-- App Title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Fruit Salad Recipes"
+            android:textSize="45sp"
+            android:textAlignment="center"
+            android:fontFamily="cursive"
+            android:textColor="#710ED0"
+            android:background="@drawable/shape"
+            android:textStyle="bold"
+            android:padding="10dp" />
+
+        <!-- Recipe Card -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="10dp"
+            android:padding="10dp"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="8dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Recipe Image -->
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="200dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/pap" />
+
+                <!-- Recipe Title -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Tropical Sunshine Salad"
+                    android:textColor="#D2691E"
+                    android:textAlignment="center"
+                    android:textSize="35sp"
+                    android:textStyle="italic"
+                    android:paddingTop="10dp"
+                    android:paddingBottom="5dp"
+                    android:fontFamily="sans-serif" />
+
+                <!-- Description -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="A vibrant mix of tropical fruits with a hint of citrus—refreshing and perfect for a sunny day."
+                    android:textSize="25sp"
+                    android:paddingBottom="10dp"
+                    android:textAlignment="center" />
+
+                <!-- Ingredients Header -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="INGREDIENTS"
+                    android:textColor="#D2691E"
+                    android:textSize="30sp"
+                    android:textStyle="italic"
+                    android:textAlignment="center"
+                    android:paddingBottom="5dp"
+                    android:fontFamily="monospace" />
+
+                <!-- Ingredients List -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingBottom="10dp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="1 cup diced mango"
+                        android:textSize="25sp"
+                        android:textAlignment="center"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="1 cup diced pineapple"
+                        android:textSize="25sp"
+                        android:textAlignment="center"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="1 cup diced papaya"
+                        android:textSize="25sp"
+                        android:textAlignment="center"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="1 kiwi, sliced"
+                        android:textSize="25sp"
+                        android:textAlignment="center"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Juice of 1 lime"
+                        android:textSize="25sp"
+                        android:textAlignment="center"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="1 tsp honey (optional)"
+                        android:textSize="25sp"
+                        android:textAlignment="center"/>
+                </LinearLayout>
+
+                <!-- Procedure Header -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="PROCEDURE"
+                    android:textColor="#D2691E"
+                    android:textSize="30sp"
+                    android:textStyle="italic"
+                    android:textAlignment="center"
+                    android:paddingBottom="5dp"
+                    android:fontFamily="monospace" />
+
+                <!-- Procedure Steps -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="1. In a large bowl, combine mango, pineapple, papaya, and kiwi."
+                        android:textSize="25sp"
+                        android:textAlignment="center"
+                        android:paddingBottom="5dp"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="2. Drizzle lime juice and honey over the fruits."
+                        android:textSize="25sp"
+                        android:textAlignment="center"
+                        android:paddingBottom="5dp"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="3. Gently toss until evenly coated."
+                        android:textSize="25sp"
+                        android:textAlignment="center"
+                        android:paddingBottom="5dp"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="4. Garnish with fresh mint leaves and serve chilled."
+                        android:textSize="25sp"
+                        android:textAlignment="center"/>
+                </LinearLayout>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+<!--        card 2-->
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="10dp"
+            android:padding="10dp"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="8dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Recipe Image -->
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="200dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/berries" />
+
+                <!-- Recipe Title -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Berry Delight Salad"
+                    android:textColor="#D2691E"
+                    android:textAlignment="center"
+                    android:textSize="35sp"
+                    android:textStyle="italic"
+                    android:paddingTop="10dp"
+                    android:paddingBottom="5dp"
+                    android:fontFamily="sans-serif" />
+
+                <!-- Description -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="A sweet and tangy salad packed with antioxidants from fresh berries."
+                    android:textSize="25sp"
+                    android:paddingBottom="10dp"
+                    android:textAlignment="center" />
+
+                <!-- Ingredients Header -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="INGREDIENTS"
+                    android:textColor="#D2691E"
+                    android:textSize="30sp"
+                    android:textStyle="italic"
+                    android:textAlignment="center"
+                    android:paddingBottom="5dp"
+                    android:fontFamily="monospace" />
+
+                <!-- Ingredients List -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingBottom="10dp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="1 cup strawberries, halved"
+                        android:textSize="25sp"
+                        android:textAlignment="center"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="1 cup blueberries"
+                        android:textSize="25sp"
+                        android:textAlignment="center"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="1 cup raspberries"
+                        android:textSize="25sp"
+                        android:textAlignment="center"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="1/2 cup blackberries"
+                        android:textSize="25sp"
+                        android:textAlignment="center"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="2 tbsp orange juice"
+                        android:textSize="25sp"
+                        android:textAlignment="center"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="1 tsp lemon zest"
+                        android:textSize="25sp"
+                        android:textAlignment="center"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="1 tbsp chia seeds (optional)"
+                        android:textSize="25sp"
+                        android:textAlignment="center"/>
+                </LinearLayout>
+
+                <!-- Procedure Header -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="PROCEDURE"
+                    android:textColor="#D2691E"
+                    android:textSize="30sp"
+                    android:textStyle="italic"
+                    android:textAlignment="center"
+                    android:paddingBottom="5dp"
+                    android:fontFamily="monospace" />
+
+                <!-- Procedure Steps -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="1. Combine all the berries in a large bowl."
+                        android:textSize="25sp"
+                        android:textAlignment="center"
+                        android:paddingBottom="5dp"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="2. Pour orange juice and sprinkle lemon zest over the berries."
+                        android:textSize="25sp"
+                        android:textAlignment="center"
+                        android:paddingBottom="5dp"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="3. Toss gently to mix."
+                        android:textSize="25sp"
+                        android:textAlignment="center"
+                        android:paddingBottom="5dp"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="4. Sprinkle chia seeds on top for a healthy crunch."
+                        android:textSize="25sp"
+                        android:textAlignment="center"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="4. Chill for 10–15 minutes before serving."
+                        android:textSize="25sp"
+                        android:textAlignment="center"/>
+                </LinearLayout>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+<!--        card 3-->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="10dp"
+            android:padding="10dp"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="8dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Recipe Image -->
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="200dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/apple" />
+
+                <!-- Recipe Title -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Creamy Banana-Apple Salad"
+                    android:textColor="#D2691E"
+                    android:textAlignment="center"
+                    android:textSize="35sp"
+                    android:textStyle="italic"
+                    android:paddingTop="10dp"
+                    android:paddingBottom="5dp"
+                    android:fontFamily="sans-serif" />
+
+                <!-- Description -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="A creamy, fruity treat that combines soft bananas and crisp apples for a delightful texture."
+                    android:textSize="25sp"
+                    android:paddingBottom="10dp"
+                    android:textAlignment="center" />
+
+                <!-- Ingredients Header -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="INGREDIENTS"
+                    android:textColor="#D2691E"
+                    android:textSize="30sp"
+                    android:textStyle="italic"
+                    android:textAlignment="center"
+                    android:paddingBottom="5dp"
+                    android:fontFamily="monospace" />
+
+                <!-- Ingredients List -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingBottom="10dp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="2 bananas, sliced"
+                        android:textSize="25sp"
+                        android:textAlignment="center"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="2 apples, diced"
+                        android:textSize="25sp"
+                        android:textAlignment="center"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="1/2 cup Greek yogurt"
+                        android:textSize="25sp"
+                        android:textAlignment="center"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="1 tbsp honey"
+                        android:textSize="25sp"
+                        android:textAlignment="center"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="1/4 tsp cinnamon"
+                        android:textSize="25sp"
+                        android:textAlignment="center"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="2 tbsp chopped walnuts (optional)"
+                        android:textSize="25sp"
+                        android:textAlignment="center"/>
+
+                </LinearLayout>
+
+                <!-- Procedure Header -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="PROCEDURE"
+                    android:textColor="#D2691E"
+                    android:textSize="30sp"
+                    android:textStyle="italic"
+                    android:textAlignment="center"
+                    android:paddingBottom="5dp"
+                    android:fontFamily="monospace" />
+
+                <!-- Procedure Steps -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="1. In a bowl, mix sliced bananas and diced apples."
+                        android:textSize="25sp"
+                        android:textAlignment="center"
+                        android:paddingBottom="5dp"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="2. In a separate small bowl, whisk Greek yogurt, honey, and cinnamon."
+                        android:textSize="25sp"
+                        android:textAlignment="center"
+                        android:paddingBottom="5dp"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="3. Pour the yogurt mixture over the fruits and toss gently."
+                        android:textSize="25sp"
+                        android:textAlignment="center"
+                        android:paddingBottom="5dp"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="4. Sprinkle chopped walnuts on top before serving."
+                        android:textSize="25sp"
+                        android:textAlignment="center"/>
+
+                </LinearLayout>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+
+<!--card 4-->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="10dp"
+            android:padding="10dp"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="8dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Recipe Image -->
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="200dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/orange" />
+
+                <!-- Recipe Title -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Citrus-Mint Fruit Salad"
+                    android:textColor="#D2691E"
+                    android:textAlignment="center"
+                    android:textSize="35sp"
+                    android:textStyle="italic"
+                    android:paddingTop="10dp"
+                    android:paddingBottom="5dp"
+                    android:fontFamily="sans-serif" />
+
+                <!-- Description -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="A refreshing, tangy salad with a zesty citrus punch, perfect for hot days."
+                    android:textSize="25sp"
+                    android:paddingBottom="10dp"
+                    android:textAlignment="center" />
+
+                <!-- Ingredients Header -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="INGREDIENTS"
+                    android:textColor="#D2691E"
+                    android:textSize="30sp"
+                    android:textStyle="italic"
+                    android:textAlignment="center"
+                    android:paddingBottom="5dp"
+                    android:fontFamily="monospace" />
+
+                <!-- Ingredients List -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingBottom="10dp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="1 orange, peeled and segmented"
+                        android:textSize="25sp"
+                        android:textAlignment="center"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="1 grapefruit, peeled and segmented"
+                        android:textSize="25sp"
+                        android:textAlignment="center"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="1/2 cup pomegranate seeds"
+                        android:textSize="25sp"
+                        android:textAlignment="center"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="1 tbsp lime juice"
+                        android:textSize="25sp"
+                        android:textAlignment="center"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="1 tsp honey (optional)"
+                        android:textSize="25sp"
+                        android:textAlignment="center"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Fresh mint leaves"
+                        android:textSize="25sp"
+                        android:textAlignment="center"/>
+
+                </LinearLayout>
+
+                <!-- Procedure Header -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="PROCEDURE"
+                    android:textColor="#D2691E"
+                    android:textSize="30sp"
+                    android:textStyle="italic"
+                    android:textAlignment="center"
+                    android:paddingBottom="5dp"
+                    android:fontFamily="monospace" />
+
+                <!-- Procedure Steps -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="1. Combine orange, grapefruit, and pomegranate seeds in a bowl."
+                        android:textSize="25sp"
+                        android:textAlignment="center"
+                        android:paddingBottom="5dp"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="2. Drizzle lime juice and honey over the fruits."
+                        android:textSize="25sp"
+                        android:textAlignment="center"
+                        android:paddingBottom="5dp"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="3. Toss gently to mix."
+                        android:textSize="25sp"
+                        android:textAlignment="center"
+                        android:paddingBottom="5dp"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="4. Garnish with fresh mint leaves and serve chilled."
+                        android:textSize="25sp"
+                        android:textAlignment="center"/>
+
+                </LinearLayout>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+<!--card 5-->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="10dp"
+            android:padding="10dp"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="8dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Recipe Image -->
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="200dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/lime" />
+
+                <!-- Recipe Title -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Exotic Avocado and Mango Salad"
+                    android:textColor="#D2691E"
+                    android:textAlignment="center"
+                    android:textSize="35sp"
+                    android:textStyle="italic"
+                    android:paddingTop="10dp"
+                    android:paddingBottom="5dp"
+                    android:fontFamily="sans-serif" />
+
+                <!-- Description -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Creamy avocado meets sweet mango in this unique, tropical-inspired salad."
+                    android:textSize="25sp"
+                    android:paddingBottom="10dp"
+                    android:textAlignment="center" />
+
+                <!-- Ingredients Header -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="INGREDIENTS"
+                    android:textColor="#D2691E"
+                    android:textSize="30sp"
+                    android:textStyle="italic"
+                    android:textAlignment="center"
+                    android:paddingBottom="5dp"
+                    android:fontFamily="monospace" />
+
+                <!-- Ingredients List -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingBottom="10dp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="1 ripe avocado, diced"
+                        android:textSize="25sp"
+                        android:textAlignment="center"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="1 cup diced mango"
+                        android:textSize="25sp"
+                        android:textAlignment="center"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="1/2 cup diced cucumber"
+                        android:textSize="25sp"
+                        android:textAlignment="center"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="1 tbsp lime juice"
+                        android:textSize="25sp"
+                        android:textAlignment="center"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="1 tsp chili flakes (optional for spice)"
+                        android:textSize="25sp"
+                        android:textAlignment="center"/>
+                </LinearLayout>
+
+                <!-- Procedure Header -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="PROCEDURE"
+                    android:textColor="#D2691E"
+                    android:textSize="30sp"
+                    android:textStyle="italic"
+                    android:textAlignment="center"
+                    android:paddingBottom="5dp"
+                    android:fontFamily="monospace" />
+
+                <!-- Procedure Steps -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="1. In a large bowl, combine avocado, mango, and cucumber."
+                        android:textSize="25sp"
+                        android:textAlignment="center"
+                        android:paddingBottom="5dp"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="2. Drizzle lime juice and sprinkle chili flakes and salt."
+                        android:textSize="25sp"
+                        android:textAlignment="center"
+                        android:paddingBottom="5dp"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="3. Toss gently to avoid mashing the avocado."
+                        android:textSize="25sp"
+                        android:textAlignment="center"
+                        android:paddingBottom="5dp"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="4. Garnish with chopped cilantro and serve immediately."
+                        android:textSize="25sp"
+                        android:textAlignment="center"/>
+
+                </LinearLayout>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+    </LinearLayout>
+</ScrollView>

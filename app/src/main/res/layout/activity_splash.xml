@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Splash">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/background"
+        android:orientation="vertical"
+        android:gravity="center"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent">
+        <!-- App Title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tasty Tropical Fruits"
+            android:fontFamily="cursive"
+            android:textAlignment="center"
+            android:textSize="45sp"
+            android:layout_margin="30dp"
+            android:textColor="#272907"
+            android:textStyle="bold" />
+        <!-- Images Container -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp">
+            <!-- Left Image (slides from right) -->
+            <ImageView
+                android:id="@+id/leftimg"
+                android:layout_width="250dp"
+                android:layout_height="310dp"
+                android:layout_marginTop="40dp"
+                android:scaleType="fitXY"
+                android:src="@drawable/fruit6" />
+            <!-- Right Image (slides from left) -->
+            <ImageView
+                android:id="@+id/rightimg"
+                android:layout_width="200dp"
+                android:layout_height="300dp"
+                android:layout_marginTop="40dp"
+                android:scaleType="fitXY"
+                android:layout_alignParentEnd="true"
+                android:src="@drawable/fruit11" />
+        </RelativeLayout>
+        <!-- Welcome Button -->
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Welcome to AfriBake"
+            android:layout_marginTop="40dp"
+            android:layout_marginHorizontal="40dp"
+            android:textStyle="bold"
+            android:paddingVertical="20dp"
+            android:textSize="20sp"
+            android:backgroundTint="#272907"
+            android:textColor="@android:color/white" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
